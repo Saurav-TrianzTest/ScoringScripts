@@ -1,0 +1,427 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.303989",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "language": "python",
+  "domain": "cz",
+  "scan_results": {
+    "Results": [
+      {
+        "rulesSummary": {
+          "ruleWiseCount": [
+            {
+              "ruleId": "cz-python-0001",
+              "violationCount": 2
+            },
+            {
+              "ruleId": "cz-python-0002",
+              "violationCount": 42
+            },
+            {
+              "ruleId": "cz-python-0006",
+              "violationCount": 2
+            },
+            {
+              "ruleId": "cz-python-0041",
+              "violationCount": 1
+            },
+            {
+              "ruleId": "cz-python-0085",
+              "violationCount": 1
+            }
+          ],
+          "totalViolations": 48,
+          "uniqueRulesViolated": 5
+        },
+        "fileStats": {
+          "totalFilesAnalyzed": 4,
+          "totalArtifactsChecked": 50,
+          "artifactWiseCount": [
+            {
+              "name": "function",
+              "count": 46
+            },
+            {
+              "name": "class",
+              "count": 0
+            },
+            {
+              "name": "file",
+              "count": 4
+            },
+            {
+              "name": "project",
+              "count": 1
+            }
+          ]
+        },
+        "violationDetails": [
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/daytrader_SILENT_singleServer.py",
+            "violations": [
+              {
+                "ruleId": "cz-python-0001",
+                "beginLine": 164,
+                "beginColumn": 1,
+                "endLine": 164,
+                "endColumn": 54
+              },
+              {
+                "ruleId": "cz-python-0001",
+                "beginLine": 262,
+                "beginColumn": 1,
+                "endLine": 262,
+                "endColumn": 108
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 189,
+                "beginColumn": 1,
+                "endLine": 189,
+                "endColumn": 64
+              },
+              {
+                "ruleId": "cz-python-0006",
+                "beginLine": 71,
+                "beginColumn": 1,
+                "endLine": 71,
+                "endColumn": 85
+              },
+              {
+                "ruleId": "cz-python-0006",
+                "beginLine": 164,
+                "beginColumn": 1,
+                "endLine": 164,
+                "endColumn": 54
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 258,
+                "beginColumn": 1,
+                "endLine": 258,
+                "endColumn": 70
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 167,
+                "beginColumn": 1,
+                "endLine": 167,
+                "endColumn": 68
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/tuneDayTrader.py",
+            "violations": [
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 146,
+                "beginColumn": 1,
+                "endLine": 146,
+                "endColumn": 39
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 318,
+                "beginColumn": 1,
+                "endLine": 318,
+                "endColumn": 40
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 299,
+                "beginColumn": 1,
+                "endLine": 299,
+                "endColumn": 40
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 337,
+                "beginColumn": 1,
+                "endLine": 337,
+                "endColumn": 48
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 367,
+                "beginColumn": 1,
+                "endLine": 367,
+                "endColumn": 40
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/resource_scripts.py",
+            "violations": [
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 317,
+                "beginColumn": 1,
+                "endLine": 317,
+                "endColumn": 86
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 449,
+                "beginColumn": 1,
+                "endLine": 449,
+                "endColumn": 37
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 618,
+                "beginColumn": 1,
+                "endLine": 618,
+                "endColumn": 46
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 495,
+                "beginColumn": 1,
+                "endLine": 495,
+                "endColumn": 84
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1373,
+                "beginColumn": 1,
+                "endLine": 1373,
+                "endColumn": 38
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1427,
+                "beginColumn": 1,
+                "endLine": 1427,
+                "endColumn": 35
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1294,
+                "beginColumn": 1,
+                "endLine": 1294,
+                "endColumn": 40
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1508,
+                "beginColumn": 1,
+                "endLine": 1508,
+                "endColumn": 35
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 551,
+                "beginColumn": 1,
+                "endLine": 551,
+                "endColumn": 38
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 162,
+                "beginColumn": 1,
+                "endLine": 162,
+                "endColumn": 64
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 315,
+                "beginColumn": 1,
+                "endLine": 315,
+                "endColumn": 84
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 73,
+                "beginColumn": 1,
+                "endLine": 73,
+                "endColumn": 45
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 475,
+                "beginColumn": 1,
+                "endLine": 475,
+                "endColumn": 84
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1182,
+                "beginColumn": 1,
+                "endLine": 1182,
+                "endColumn": 34
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1237,
+                "beginColumn": 1,
+                "endLine": 1237,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cz-python-0041",
+                "beginLine": 4,
+                "beginColumn": 1,
+                "endLine": 4,
+                "endColumn": 19
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1061,
+                "beginColumn": 1,
+                "endLine": 1061,
+                "endColumn": 33
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1003,
+                "beginColumn": 1,
+                "endLine": 1003,
+                "endColumn": 34
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 518,
+                "beginColumn": 1,
+                "endLine": 518,
+                "endColumn": 84
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1330,
+                "beginColumn": 1,
+                "endLine": 1330,
+                "endColumn": 39
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 380,
+                "beginColumn": 1,
+                "endLine": 380,
+                "endColumn": 34
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 89,
+                "beginColumn": 1,
+                "endLine": 89,
+                "endColumn": 49
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1253,
+                "beginColumn": 1,
+                "endLine": 1253,
+                "endColumn": 34
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 674,
+                "beginColumn": 1,
+                "endLine": 674,
+                "endColumn": 60
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 61,
+                "beginColumn": 1,
+                "endLine": 61,
+                "endColumn": 32
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 196,
+                "beginColumn": 1,
+                "endLine": 196,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 889,
+                "beginColumn": 1,
+                "endLine": 889,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 963,
+                "beginColumn": 1,
+                "endLine": 963,
+                "endColumn": 38
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 313,
+                "beginColumn": 1,
+                "endLine": 313,
+                "endColumn": 84
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 840,
+                "beginColumn": 1,
+                "endLine": 840,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 127,
+                "beginColumn": 1,
+                "endLine": 127,
+                "endColumn": 53
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 928,
+                "beginColumn": 1,
+                "endLine": 928,
+                "endColumn": 60
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 233,
+                "beginColumn": 1,
+                "endLine": 233,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 1120,
+                "beginColumn": 1,
+                "endLine": 1120,
+                "endColumn": 33
+              },
+              {
+                "ruleId": "cz-python-0002",
+                "beginLine": 334,
+                "beginColumn": 1,
+                "endLine": 334,
+                "endColumn": 35
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/Dockerfile",
+            "violations": [
+              {
+                "ruleId": "cz-python-0085",
+                "beginLine": 1,
+                "beginColumn": 1,
+                "endLine": 1,
+                "endColumn": 23
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

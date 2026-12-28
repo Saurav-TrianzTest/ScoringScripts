@@ -1,0 +1,194 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.302795",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "language": "python",
+  "domain": "cr",
+  "scan_results": {
+    "Results": [
+      {
+        "rulesSummary": {
+          "ruleWiseCount": [
+            {
+              "ruleId": "cr-python-0054",
+              "violationCount": 5
+            },
+            {
+              "ruleId": "cr-python-0096",
+              "violationCount": 5
+            },
+            {
+              "ruleId": "cr-python-0058",
+              "violationCount": 5
+            },
+            {
+              "ruleId": "cr-python-0000",
+              "violationCount": 1
+            }
+          ],
+          "totalViolations": 16,
+          "uniqueRulesViolated": 4
+        },
+        "fileStats": {
+          "totalFilesAnalyzed": 4,
+          "totalArtifactsChecked": 50,
+          "artifactWiseCount": [
+            {
+              "name": "function",
+              "count": 46
+            },
+            {
+              "name": "class",
+              "count": 0
+            },
+            {
+              "name": "file",
+              "count": 4
+            },
+            {
+              "name": "project",
+              "count": 1
+            }
+          ]
+        },
+        "violationDetails": [
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/daytrader_SILENT_singleServer.py",
+            "violations": [
+              {
+                "ruleId": "cr-python-0058",
+                "beginLine": 352,
+                "beginColumn": 3,
+                "endLine": 352,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0000",
+                "beginLine": 164,
+                "beginColumn": 1,
+                "endLine": 164,
+                "endColumn": 54
+              },
+              {
+                "ruleId": "cr-python-0054",
+                "beginLine": 191,
+                "beginColumn": 2,
+                "endLine": 191,
+                "endColumn": 11
+              },
+              {
+                "ruleId": "cr-python-0058",
+                "beginLine": 191,
+                "beginColumn": 2,
+                "endLine": 191,
+                "endColumn": 11
+              },
+              {
+                "ruleId": "cr-python-0096",
+                "beginLine": 352,
+                "beginColumn": 3,
+                "endLine": 352,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0054",
+                "beginLine": 352,
+                "beginColumn": 3,
+                "endLine": 352,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0096",
+                "beginLine": 191,
+                "beginColumn": 2,
+                "endLine": 191,
+                "endColumn": 11
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/tuneDayTrader.py",
+            "violations": [
+              {
+                "ruleId": "cr-python-0058",
+                "beginLine": 136,
+                "beginColumn": 9,
+                "endLine": 136,
+                "endColumn": 18
+              },
+              {
+                "ruleId": "cr-python-0096",
+                "beginLine": 136,
+                "beginColumn": 9,
+                "endLine": 136,
+                "endColumn": 18
+              },
+              {
+                "ruleId": "cr-python-0054",
+                "beginLine": 136,
+                "beginColumn": 9,
+                "endLine": 136,
+                "endColumn": 18
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/scripts/resource_scripts.py",
+            "violations": [
+              {
+                "ruleId": "cr-python-0054",
+                "beginLine": 77,
+                "beginColumn": 3,
+                "endLine": 77,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0058",
+                "beginLine": 167,
+                "beginColumn": 3,
+                "endLine": 167,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0096",
+                "beginLine": 167,
+                "beginColumn": 3,
+                "endLine": 167,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0096",
+                "beginLine": 77,
+                "beginColumn": 3,
+                "endLine": 77,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0058",
+                "beginLine": 77,
+                "beginColumn": 3,
+                "endLine": 77,
+                "endColumn": 12
+              },
+              {
+                "ruleId": "cr-python-0054",
+                "beginLine": 167,
+                "beginColumn": 3,
+                "endLine": 167,
+                "endColumn": 12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

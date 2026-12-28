@@ -1,0 +1,126 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.303024",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "language": "jsp",
+  "domain": "cz",
+  "scan_results": {
+    "Results": [
+      {
+        "rulesSummary": {
+          "ruleWiseCount": [
+            {
+              "ruleId": "cz-jsp-0061",
+              "violationCount": 5
+            },
+            {
+              "ruleId": "cz-jsp-0079",
+              "violationCount": 1
+            },
+            {
+              "ruleId": "cz-jsp-0032",
+              "violationCount": 1
+            }
+          ],
+          "totalViolations": 7,
+          "uniqueRulesViolated": 3
+        },
+        "fileStats": {
+          "totalFilesAnalyzed": 30,
+          "totalArtifactsChecked": 1189,
+          "artifactWiseCount": [
+            {
+              "name": "function",
+              "count": 281
+            },
+            {
+              "name": "class",
+              "count": 1
+            },
+            {
+              "name": "file",
+              "count": 30
+            },
+            {
+              "name": "project",
+              "count": 1
+            },
+            {
+              "name": "script_block",
+              "count": 877
+            }
+          ]
+        },
+        "violationDetails": [
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml",
+            "violations": [
+              {
+                "ruleId": "cz-jsp-0061",
+                "beginLine": 23,
+                "beginColumn": 7,
+                "endLine": 23,
+                "endColumn": 30
+              },
+              {
+                "ruleId": "cz-jsp-0061",
+                "beginLine": 35,
+                "beginColumn": 7,
+                "endLine": 35,
+                "endColumn": 30
+              },
+              {
+                "ruleId": "cz-jsp-0079",
+                "beginLine": 6,
+                "beginColumn": 3,
+                "endLine": 6,
+                "endColumn": 29
+              },
+              {
+                "ruleId": "cz-jsp-0061",
+                "beginLine": 42,
+                "beginColumn": 7,
+                "endLine": 42,
+                "endColumn": 30
+              },
+              {
+                "ruleId": "cz-jsp-0032",
+                "beginLine": 6,
+                "beginColumn": 3,
+                "endLine": 6,
+                "endColumn": 29
+              }
+            ]
+          },
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml",
+            "violations": [
+              {
+                "ruleId": "cz-jsp-0061",
+                "beginLine": 22,
+                "beginColumn": 7,
+                "endLine": 22,
+                "endColumn": 30
+              },
+              {
+                "ruleId": "cz-jsp-0061",
+                "beginLine": 28,
+                "beginColumn": 7,
+                "endLine": 28,
+                "endColumn": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

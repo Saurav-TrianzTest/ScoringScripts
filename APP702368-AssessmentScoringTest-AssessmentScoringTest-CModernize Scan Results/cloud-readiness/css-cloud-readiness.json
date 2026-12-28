@@ -1,0 +1,77 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.299370",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "language": "css",
+  "domain": "cr",
+  "scan_results": {
+    "Results": [
+      {
+        "rulesSummary": {
+          "ruleWiseCount": [
+            {
+              "ruleId": "cr-css-0051",
+              "violationCount": 3
+            }
+          ],
+          "totalViolations": 3,
+          "uniqueRulesViolated": 1
+        },
+        "fileStats": {
+          "totalFilesAnalyzed": 22,
+          "totalArtifactsChecked": 0,
+          "artifactWiseCount": [
+            {
+              "name": "class",
+              "count": 0
+            },
+            {
+              "name": "method",
+              "count": 0
+            },
+            {
+              "name": "function",
+              "count": 0
+            }
+          ]
+        },
+        "violationDetails": [
+          {
+            "filename": "/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/src/main/webapp/style-jsf.css",
+            "violations": [
+              {
+                "ruleId": "cr-css-0051",
+                "beginLine": 63,
+                "beginColumn": 14,
+                "endLine": 63,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cr-css-0051",
+                "beginLine": 100,
+                "beginColumn": 14,
+                "endLine": 100,
+                "endColumn": 36
+              },
+              {
+                "ruleId": "cr-css-0051",
+                "beginLine": 138,
+                "beginColumn": 14,
+                "endLine": 138,
+                "endColumn": 36
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

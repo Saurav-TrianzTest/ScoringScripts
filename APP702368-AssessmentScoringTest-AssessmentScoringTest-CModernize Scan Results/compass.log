@@ -1,0 +1,627 @@
+time="2026-12-28T07:23:48Z" level=info msg="CLI arguments (key = value):"
+time="2026-12-28T07:23:48Z" level=info msg="  request_type = {\"request_type\":\"file\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  repo_details = "
+time="2026-12-28T07:23:48Z" level=info msg="  scan_request = {\"tenant_id\":\"TNT1001\",\"component_id\":\"CMP874013\",\"run_id\":\"TNT1001_CMP874013_1798442628793\",\"scan_result_id\":\"SCNR956644\",\"profile_id\":\"RP0000\",\"launched_on\":\"2026-12-28T07:23:48.829707001\",\"scan_id\":\"SC838949\",\"app_id\":\"APP702368\",\"scan_profile\":\"string\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  sourcecode_path = {\"path\":\"/modernize-data/TNT1001/sourcecode/APP702368/CMP874013/sample.daytrader7-master 1.zip\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  scan_type = {\"scan_type\":[\"cts\",\"ossv\",\"cz\",\"db\",\"cq\",\"ts\",\"vu\",\"cr\"]}"
+time="2026-12-28T07:23:48Z" level=info msg="  loc_request = "
+time="2026-12-28T07:23:48Z" level=info msg="  rule_profile = "
+time="2026-12-28T07:23:48Z" level=info msg="  callback_api = {\"callback_api\":\"http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  mode = {\"mode\":\"online\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  env = {\"env\":\"qa\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  domain = {\"domain\":\"qe-ai.cmodernize.com\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  llm_provider = {\"llmProvider\":\"c-orchestra\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  llm_configuration = {\"connectionId\":\"CON0003\",\"connectionName\":\"c-orchestra\",\"portkeyBaseUrl\":\"\",\"providerType\":\"c-orchestra\",\"configuration\":{\"baseUrl\":\"https://c-arena-internal.conciertoai.com\",\"tokenUrl\":\"https://c-arena-internal.conciertoai.com/v1/oauth/token\",\"clientId\":\"c-modernize-qa\",\"modelId\":\"Bach-2.0\",\"scope\":\"llm:invoke\",\"clientSecret\":\"agX2FKNhA5yvAaf+ILpzOkX84+HZpC959pQPYIakurQ6HCTB/kd+FmWOIyJBZw5CX50SqO092YNZKA3v2zCXiWDAZyswLTG2gSC2bQZmaBN0/n7QdOoT3/eWm/Jp/f2mfrVF7sw5KTPKFzwG0/DQG2Sk\",\"userEmail\":\"cModernize@trianz.com\",\"logRedaction\":true,\"strategy\":{\"mode\":\"fallback\"},\"timeout\":60000,\"requestTimeout\":30000},\"modelParameters\":{\"maxTokens\":32000},\"status\":\"disabled\",\"createdAt\":\"\",\"updatedAt\":\"\"}"
+time="2026-12-28T07:23:48Z" level=info msg="  upload_method = "
+time="2026-12-28T07:23:48Z" level=info msg="  dbschemas = "
+time="2026-12-28T07:23:48Z" level=info msg="profile_id present without profile_key; defaulting to profile_key='rule_profile'"
+time="2026-12-28T07:23:48Z" level=info msg="Loading profile rules" profileID=RP0000 profilePath=/modernize-data/profiles/RP0000/rule_profile.json
+time="2026-12-28T07:23:48Z" level=error msg="Failed to load rule_profile rules for profile_id 'RP0000': profile rule file not found at /modernize-data/profiles/RP0000/rule_profile.json: stat /modernize-data/profiles/RP0000/rule_profile.json: no such file or directory"
+time="2026-12-28T07:23:48Z" level=info msg="Ignoring profile_id 'RP0000' and continuing with regular rule scan using scan_type: [cts ossv cz db cq ts vu cr]"
+time="2026-12-28T07:23:48Z" level=info msg="Domain =====================: qe-ai.cmodernize.com"
+time="2026-12-28T07:23:48Z" level=info msg="Env =====================: qa"
+time="2026-12-28T07:23:48Z" level=info msg="DBSchemaAPI =====================: https://qe-ai.cmodernize.com/launchDBSchemaAIScan"
+time="2026-12-28T07:23:48Z" level=info msg="Local IP:  172.17.0.18"
+time="2026-12-28T07:23:48Z" level=info msg="Container IP:  "
+time="2026-12-28T07:23:48Z" level=info msg="System Mode is 'online'"
+time="2026-12-28T07:23:48Z" level=info msg="Operating in online mode API enabled."
+time="2026-12-28T07:23:48Z" level=info msg="Successfully created db directory" vulnDBPath=/compass/db
+time="2026-12-28T07:23:48Z" level=info msg="Vuln DB directory created in path : /compass/db"
+time="2026-12-28T07:23:48Z" level=info msg="Handling upload request" requestType=file runID=TNT1001_CMP874013_1798442628793 tenantID=TNT1001
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: Connecting to file.==== payload===" logMessage="Connecting to file" progress=0 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.880489 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="Detected file system. Proceeding to extracts..." path="/modernize-data/TNT1001/sourcecode/APP702368/CMP874013/sample.daytrader7-master 1.zip"
+time="2026-12-28T07:23:48Z" level=info msg="====\tcallback.SendLogMessage ====API: Reading file.==== payload===" logMessage="Extracting file" progress=1 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.886299 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="Extract dri Path: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793"
+time="2026-12-28T07:23:48Z" level=info msg="Archive will be extracted into subdirectory named after input file" archiveStem="sample.daytrader7-master 1" extractDir="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1" sourceCodePath=/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: File reading in progress (2%).==== payload===" logMessage="File Extracting Inprogress" progress=2 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.887821 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: File reading in progress (3%).==== payload===" logMessage="File Extracting Inprogress" progress=3 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.888747 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: File reading in progress (4%).==== payload===" logMessage="File Extracting Inprogress" progress=4 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.951087 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: File extraction completed (5%).==== payload===" logMessage="File Extracting is successfully completed" progress=5 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.952677 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="archive first-entry top-level hint (for diagnostics only)" firstArchiveTopLevel=sample.daytrader7-master
+time="2026-12-28T07:23:48Z" level=info msg="Archive layout: single top-level directory; scanning inside it" extractDir="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1" scanRoot="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:48Z" level=info msg="resolved scan root after extraction" scanRoot="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: Initiating tech stack identification.==== payload===" logMessage="Tech stack identification Initiating on the repo" progress=6 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.953896 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="7th API Request Intiated==== true"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="7th API Request completed==== Tech stack identification Initiating on the repo"
+time="2026-12-28T07:23:48Z" level=info msg="Progress calculator initialized with dynamic progress values" allProgress="map[cq:{11 50 100} cr:{11 50 100} cts:{11 50 100} cz:{11 50 100} db:{11 50 100} ossv:{11 50 100} ts:{1 5 10} vu:{11 50 100}]" selectedScanners="[ossv cq cr cz vu db cts]"
+time="2026-12-28T07:23:48Z" level=info msg="Starting to scan directory for tech stack files (V2)" path="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: Tech stack identification starting (7%).==== payload===" logMessage="Tech stack identification InProgress" progress=7 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.954805 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="8th API Request Initiated==== true"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="8th API Request completed==== Tech stack identification InProgress"
+time="2026-12-28T07:23:48Z" level=info msg="Initialized language registry with detectors" detectorCount=16 supportedLanguages="[dart elixir julia .NET python rust ruby C/C++ scala java php javascript go cpp conda swift]"
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: Tech stack detection in progress (8%).==== payload===" logMessage="Tech stack identification InProgress" progress=8 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.955533 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="Total File Count: 185"
+time="2026-12-28T07:23:48Z" level=info msg="Total File By Extension Count:map[.css:2 .html:19 .java:108 .jsp:24 .py:3 .txt:6 .xml:13 .yaml:5 .yml:1 pom.xml:4]"
+time="2026-12-28T07:23:48Z" level=info msg="Detected Programming Languages: [java jsp css python html]"
+time="2026-12-28T07:23:48Z" level=info msg="Total lines of code detected" lines=30064
+time="2026-12-28T07:23:48Z" level=info msg="Detected Frameworks:[python 3.6]"
+time="2026-12-28T07:23:48Z" level=info msg="Detected versions:[{Python 3.5} {Java 1.8} {HTML HTML4} {JSP 1.2} {css CSS1}]"
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=javascript
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=java
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=html
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=jsp
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=css
+time="2026-12-28T07:23:48Z" level=info msg="Supported language detected - scanner will be initiated" language=python
+time="2026-12-28T07:23:48Z" level=info msg="Scanner language support status" hasCSASupportedLang=true hasCodeHealthSupportedLang=true hasContainerizationSupportedLang=true hasOSSVSupportedLang=true
+time="2026-12-28T07:23:48Z" level=info msg="====SendLogMessage ====API: Tech stack identification successfully completed (10%).==== payload===" logMessage="Tech stack identification successfully completed" progress=10 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:48Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:48Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:48Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:48Z" level=info msg="Tech stack identification completed==== Tech stack identification successfully completed"
+time="2026-12-28T07:23:49Z" level=info msg="Module cache initialized (modules detected once)" moduleCount=1 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:49Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:49Z" level=info msg="====InsertResultFileToKafka ====Tech Stack Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack/tech-stack.json scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:49.007156 profile_id:RP0000}" scannerType="Tech Stack"
+time="2026-12-28T07:23:49Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:49Z" level=info msg="Single module detected, skipping per-module tech-stack generation to avoid duplication" moduleCount=1 moduleName=daytrader-ee7-web
+time="2026-12-28T07:23:49Z" level=info msg="Profile ID detected, loading custom rule profile" profileID=RP0000
+time="2026-12-28T07:23:49Z" level=info msg="Loading profile rules" profileID=RP0000 profilePath=/modernize-data/profiles/RP0000/rule_profile.json
+time="2026-12-28T07:23:49Z" level=error msg="Invalid profile_id: no such profile found in profiles directory (/modernize-data/profiles/RP0000)" error="profile rule file not found at /modernize-data/profiles/RP0000/rule_profile.json: stat /modernize-data/profiles/RP0000/rule_profile.json: no such file or directory"
+time="2026-12-28T07:23:49Z" level=info msg="Profile ID detected, loading custom rule profile" profileID=RP0000
+time="2026-12-28T07:23:49Z" level=info msg="Loading profile rules" profileID=RP0000 profilePath=/modernize-data/profiles/RP0000/rule_profile.json
+time="2026-12-28T07:23:49Z" level=error msg="Invalid profile_id: no such profile found in profiles directory (/modernize-data/profiles/RP0000)" error="profile rule file not found at /modernize-data/profiles/RP0000/rule_profile.json: stat /modernize-data/profiles/RP0000/rule_profile.json: no such file or directory"
+time="2026-12-28T07:23:49Z" level=info msg="Selective scanning based on scan type" scanTypes="[cts ossv cz db cq ts vu cr]"
+time="2026-12-28T07:23:49Z" level=info msg="[COMBINED-PROGRESS] Both OSSV and CQ requested in selective mode - using combined progress tracker" cqSupported=true ossvSupported=true
+time="2026-12-28T07:23:49Z" level=info msg="Running Tech Stack scanner (ts)"
+time="2026-12-28T07:23:49Z" level=info msg="[SCANNER-SKIP] SQL Dependency scanner skipped - no non-Java sql-dependency languages"
+time="2026-12-28T07:23:49Z" level=info msg="[SCANNER] DB Dependency scanner using predefined rules — profile not loaded"
+time="2026-12-28T07:23:49Z" level=info msg="═══════════════════════════════════════════════════════════════"
+time="2026-12-28T07:23:49Z" level=info msg="                    SCANNER EXECUTION PLAN                      "
+time="2026-12-28T07:23:49Z" level=info msg="═══════════════════════════════════════════════════════════════"
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Selected scanners" scanners="[ossv cq cr cz vu db-dependency]" totalScanners=6
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] System resources" cpuCores=16 totalFiles=185
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Parallel execution capacity" capacity=2
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] OSSV and CQ will run together (combined progress)"
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Scanners will run in BATCHES" batchSize=2 totalBatches=3
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Batch execution plan" batchNumber=1 scanners="[ossv cq]"
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN]   → OSSV and CQ in same batch (combined progress)"
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Batch execution plan" batchNumber=2 scanners="[cr cz]"
+time="2026-12-28T07:23:49Z" level=info msg="[EXECUTION-PLAN] Batch execution plan" batchNumber=3 scanners="[vu db-dependency]"
+time="2026-12-28T07:23:49Z" level=info msg="═══════════════════════════════════════════════════════════════"
+time="2026-12-28T07:23:49Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:49Z" level=info msg="Preparing unified single-pass static analysis for multiple domains" count=3 domains="[cq cr cz vu]" repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=javascript ruleCount=74 ruleFile=/compass/rules/detection/javascript/javascript-cq-detect-rules.json ruleType=cq scannerType="Code Health"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=java ruleCount=545 ruleFile=/compass/rules/detection/java/java-cq-detect-rules.json ruleType=cq scannerType="Code Health"
+time="2026-12-28T07:23:49Z" level=warning msg="Rule file not found, skipping language" ruleFile=/compass/rules/detection/html/html-cq-detect-rules.json
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=jsp ruleCount=85 ruleFile=/compass/rules/detection/jsp/jsp-cq-detect-rules.json ruleType=cq scannerType="Code Health"
+time="2026-12-28T07:23:49Z" level=warning msg="Rule file not found, skipping language" ruleFile=/compass/rules/detection/css/css-cq-detect-rules.json
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=python ruleCount=105 ruleFile=/compass/rules/detection/python/python-cq-detect-rules.json ruleType=cq scannerType="Code Health"
+time="2026-12-28T07:23:49Z" level=info msg="Query compilation cache cleared"
+time="2026-12-28T07:23:49Z" level=info msg="Pre-compiling all tree-sitter queries for performance optimization"
+time="2026-12-28T07:23:49Z" level=info msg="Query pre-compilation completed" totalCachedQueries=0
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=javascript ruleCount=321 ruleFile=/compass/rules/detection/javascript/javascript-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=java ruleCount=178 ruleFile=/compass/rules/detection/java/java-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=html ruleCount=34 ruleFile=/compass/rules/detection/html/html-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=jsp ruleCount=100 ruleFile=/compass/rules/detection/jsp/jsp-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=css ruleCount=28 ruleFile=/compass/rules/detection/css/css-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=python ruleCount=100 ruleFile=/compass/rules/detection/python/python-cr-detect-rules.json ruleType=cr scannerType="Cloud Readiness"
+time="2026-12-28T07:23:49Z" level=info msg="Query compilation cache cleared"
+time="2026-12-28T07:23:49Z" level=info msg="Pre-compiling all tree-sitter queries for performance optimization"
+time="2026-12-28T07:23:49Z" level=info msg="Query pre-compilation completed" totalCachedQueries=0
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=javascript ruleCount=136 ruleFile=/compass/rules/detection/javascript/javascript-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=java ruleCount=137 ruleFile=/compass/rules/detection/java/java-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=html ruleCount=18 ruleFile=/compass/rules/detection/html/html-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=jsp ruleCount=80 ruleFile=/compass/rules/detection/jsp/jsp-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=css ruleCount=18 ruleFile=/compass/rules/detection/css/css-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Loaded external rules for language" language=python ruleCount=88 ruleFile=/compass/rules/detection/python/python-cz-detect-rules.json ruleType=cz scannerType=Containerization
+time="2026-12-28T07:23:49Z" level=info msg="Query compilation cache cleared"
+time="2026-12-28T07:23:49Z" level=info msg="Pre-compiling all tree-sitter queries for performance optimization"
+time="2026-12-28T07:23:49Z" level=info msg="Query pre-compilation completed" totalCachedQueries=0
+time="2026-12-28T07:23:49Z" level=info msg="Unified scan: processing languages in parallel" languages="[java jsp html javascript python css]" maxParallel=6 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master" workerBudget=32
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=5 processed=1 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=10 processed=2 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=15 processed=3 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=20 processed=4 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=25 processed=5 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=30 processed=6 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=35 processed=7 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=40 processed=8 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=45 processed=9 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=50 processed=10 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=55 processed=11 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=60 processed=12 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=65 processed=13 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=70 processed=14 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=75 processed=15 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=80 processed=16 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=9 processed=2 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=13 processed=3 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=18 processed=4 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=22 processed=5 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=27 processed=6 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=31 processed=7 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=36 processed=8 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=40 processed=9 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=45 processed=10 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=50 processed=11 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=59 processed=13 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=63 processed=14 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=68 processed=15 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=72 processed=16 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=85 processed=17 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=77 processed=17 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=81 processed=18 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=86 processed=19 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=90 processed=20 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=90 processed=18 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=95 processed=21 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=100 processed=22 total=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress completed" elapsed=0s processed=22 totalFiles=22
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=95 processed=19 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=100 processed=20 total=20
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress completed" elapsed=0s processed=20 totalFiles=20
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=4
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=25 processed=1 total=4
+time="2026-12-28T07:23:49Z" level=error msg="Failed to compile pattern, skipping" error="failed to compile pattern '(?s)org\\.apache\\.catalina\\.servlets\\.DefaultServlet.{0,1500}?<param-name>\\s*readonly\\s*</param-name>\\s*<param-value>\\s*false\\s*</param-value>': error parsing regexp: invalid repeat count: `{0,1500}`" pattern="(?s)org\\.apache\\.catalina\\.servlets\\.DefaultServlet.{0,1500}?<param-name>\\s*readonly\\s*</param-name>\\s*<param-value>\\s*false\\s*</param-value>" rule=cq-java-0936
+time="2026-12-28T07:23:49Z" level=error msg="Failed to compile pattern, skipping" error="failed to compile pattern '(?s)<datasource\\b[^>]*>.{0,1500}?<password>\\s*[^<\\s$][^<]*</password>': error parsing regexp: invalid repeat count: `{0,1500}`" pattern="(?s)<datasource\\b[^>]*>.{0,1500}?<password>\\s*[^<\\s$][^<]*</password>" rule=cr-java-0069
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=20 processed=1 total=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=40 processed=2 total=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=60 processed=3 total=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=80 processed=4 total=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=100 processed=5 total=5
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress completed" elapsed=0s processed=5 totalFiles=5
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=6 processed=2 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=10 processed=3 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=16 processed=5 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=20 processed=6 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=26 processed=8 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=30 processed=9 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=36 processed=11 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=40 processed=12 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=46 processed=14 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=50 processed=15 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=56 processed=17 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=60 processed=18 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=66 processed=20 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=70 processed=21 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=76 processed=23 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=80 processed=24 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=86 processed=26 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=90 processed=27 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=96 processed=29 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=100 processed=30 total=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress completed" elapsed=0s processed=30 totalFiles=30
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=50 processed=2 total=4
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=75 processed=3 total=4
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=100 processed=4 total=4
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress completed" elapsed=0s processed=4 totalFiles=4
+time="2026-12-28T07:23:49Z" level=error msg="Failed to compile pattern, skipping" error="failed to compile pattern '(?s)<datasource\\b[^>]*>.{0,1500}?<password>\\s*[^<\\s$][^<]*</password>': error parsing regexp: invalid repeat count: `{0,1500}`" pattern="(?s)<datasource\\b[^>]*>.{0,1500}?<password>\\s*[^<\\s$][^<]*</password>" rule=cr-java-0069
+time="2026-12-28T07:23:49Z" level=info msg="Progress bar created for Static Analysis" message="Processing files for Static Analysis" totalFiles=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=5 processed=6 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=10 processed=11 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=15 processed=17 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=20 processed=22 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=25 processed=28 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=30 processed=33 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=35 processed=39 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=40 processed=44 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=45 processed=50 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=50 processed=55 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=55 processed=60 total=109
+time="2026-12-28T07:23:49Z" level=info msg="Static Analysis progress update" percentage=60 processed=66 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=65 processed=71 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=70 processed=77 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=75 processed=82 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=80 processed=88 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=85 processed=93 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=90 processed=99 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=95 processed=104 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress update" percentage=100 processed=109 total=109
+time="2026-12-28T07:23:50Z" level=info msg="Static Analysis progress completed" elapsed=1s processed=109 totalFiles=109
+time="2026-12-28T07:23:50Z" level=info msg="Unified multi-domain repository scan completed (single-pass per language)" domainCount=3 languages=6 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master" runID=TNT1001_CMP874013_1798442628793 scannerCount=3
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-ORCHESTRATOR] Starting parallel execution" capacity=2 scanners="[ossv cq cr cz vu db-dependency]"
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-EXEC] Starting Code Health (CQ) scanner"
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-EXEC] CQ: Using combined progress tracking with OSSV"
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-EXEC] Starting OSSV (Vulnerability) scanner"
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-EXEC] OSSV: Using combined progress tracking with CQ"
+time="2026-12-28T07:23:50Z" level=info msg="OSSV: Set language distribution for progress tracking (combined mode)" dependencyFilesPerLanguage="map[java:4]"
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan Initiating.==== payload===" logMassage="OSSV & Code Health Scan Initiating" progress=11 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="[OSSV-Combined] Found 4 pom.xml files (Java)"
+time="2026-12-28T07:23:50Z" level=info msg="[OPTIMIZED] Extracted repository path: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master (from 4 pom.xml files)"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER] Starting discovery of pom.xml files in repository: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master"
+time="2026-12-28T07:23:50Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:50Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/javascript
+time="2026-12-28T07:23:50Z" level=info msg="[PERF] Discovery completed in 3.419832ms"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER] Found 4 pom.xml files in repository"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER]   1. /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER]   2. /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER]   3. /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[DISCOVER]   4. /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Starting parallel processing of 4 pom.xml files"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Using max concurrency: 4 (CPU cores: 16, optimized for multi-request scenarios)"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Waiting for all pom.xml files to complete processing..."
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Starting processing of pom.xml: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Starting processing of pom.xml: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Starting processing of pom.xml: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-PROCESS] Starting processing of pom.xml: /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg=thisFileParser
+time="2026-12-28T07:23:50Z" level=info msg="Parsing pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg=thisFileParser
+time="2026-12-28T07:23:50Z" level=info msg="Parsing pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health
+time="2026-12-28T07:23:50Z" level=info msg="Detecting languages in repository..."
+time="2026-12-28T07:23:50Z" level=info msg="Code Health (callback): Set language distribution for progress tracking" fileCountPerLanguage="map[css:3 html:20 java:109 javascript:5 jsp:30 python:4]"
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="[SKIP-MODULES] Removed <modules> section from POM file /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml before parsing"
+time="2026-12-28T07:23:50Z" level=info msg=thisFileParser
+time="2026-12-28T07:23:50Z" level=info msg="Parsing pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[SKIP-MODULES] Removed <modules> section from POM file /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml before parsing"
+time="2026-12-28T07:23:50Z" level=info msg=thisFileParser
+time="2026-12-28T07:23:50Z" level=info msg="Parsing pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="Using unified multi-domain scan results" scannerType="Code Health"
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan InProgress (20%).==== payload===" logMassage="OSSV & Code Health Scan InProgress" progress=20 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="====Change Status ====OSSV & Code Health Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan InProgress (30%).==== payload===" logMassage="OSSV & Code Health Scan InProgress" progress=30 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="====Change Status ====OSSV & Code Health Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan InProgress (40%).==== payload===" logMassage="OSSV & Code Health Scan InProgress" progress=40 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errornet.wasdev.wlp.sample:daytrader-ee7-ejb:1.0-SNAPSHOT was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errornet.wasdev.wlp.sample:daytrader-ee7-web:1.0-SNAPSHOT was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=info msg="[PERF] Parsed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml in 4.515334ms: found 1 packages"
+time="2026-12-28T07:23:50Z" level=info msg="Detecting vulnerabilities..."
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Scanning 1 packages for vulnerabilities in /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PERF] Parsed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml in 4.613557ms: found 3 packages"
+time="2026-12-28T07:23:50Z" level=info msg="Detecting vulnerabilities..."
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Scanning 3 packages for vulnerabilities in /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Calling library.Detect for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml (app.Type: pom)"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Database not yet initialized, entering initialization path"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] sync.Once executing - this should only happen once"
+time="2026-12-28T07:23:50Z" level=info msg="Successfully created db directory" vulnDBPath=/compass/db
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Opening database for the first time at: /compass/db/compass.db"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Opening DB in read-only mode (allows multiple processes to access concurrently)"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Attempting to open BoltDB at: /compass/db/compass.db (mode: read-only, timeout: 5s)"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Calling library.Detect for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml (app.Type: pom)"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Successfully opened BoltDB at: /compass/db/compass.db (mode: read-only)"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] Database opened successfully and stored in global variable at: /compass/db/compass.db"
+time="2026-12-28T07:23:50Z" level=info msg="[DB-INIT] sync.Once completed, checking if DB was successfully initialized"
+time="2026-12-28T07:23:50Z" level=info msg="Successfully created db directory" vulnDBPath=/compass/db
+time="2026-12-28T07:23:50Z" level=info msg="New Db initialized: {0x1d3a2ec47448}"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-DETECT] Starting parallel vulnerability scan for 3 packages (max concurrency: 8, CPU cores: 16)"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-DETECT] Starting parallel vulnerability scan for 1 packages (max concurrency: 8, CPU cores: 16)"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader7"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7-ejb"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7-web"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="====Change Status ====OSSV & Code Health Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan InProgress (50%).==== payload===" logMassage="OSSV & Code Health Scan InProgress" progress=50 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="====Change Status ====OSSV & Code Health Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:50Z" level=info msg="Restricting scanner result files to languages in both tech-stack.json and scanner detection" allowedLanguages="[css python java html jsp]" detectedLanguages="[javascript java html jsp css python]" techStackLanguages="[python java html jsp css]"
+time="2026-12-28T07:23:50Z" level=info msg="Skipping language in results - not in tech-stack.json and scanner-detected languages" language=javascript
+time="2026-12-28T07:23:50Z" level=info msg="====InsertResultFileToKafka ==== Code Health Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/python-code-health.json language=python scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:50.901895 profile_id:RP0000}" scannerType="Code Health"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:50Z" level=info msg="Completed Code Health language result generation and submission" language=python outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/python-code-health.json violations=2261
+time="2026-12-28T07:23:50Z" level=error msg="Failed to fetchurlhttps://repo.maven.apache.org/maven2/javax/javaee-api/7.0/javaee-api-7.0.pomstatusCode429"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errorjavax:javaee-api:7.0 was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=error msg="Failed to fetchurlhttps://repo.maven.apache.org/maven2/javax/javaee-api/7.0/javaee-api-7.0.pomstatusCode429"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errorjavax:javaee-api:7.0 was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=info msg="====InsertResultFileToKafka ==== Code Health Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/java-code-health.json language=java scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:50.943944 profile_id:RP0000}" scannerType="Code Health"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:50Z" level=info msg="Completed Code Health language result generation and submission" language=java outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/java-code-health.json violations=14267
+time="2026-12-28T07:23:50Z" level=info msg="====InsertResultFileToKafka ==== Code Health Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/jsp-code-health.json language=jsp scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:50.945328 profile_id:RP0000}" scannerType="Code Health"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:50Z" level=error msg="Failed to fetchurlhttps://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pomstatusCode429"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errorjavax.annotation:javax.annotation-api:1.3.2 was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=info msg="Completed Code Health language result generation and submission" language=jsp outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health/jsp-code-health.json violations=14
+time="2026-12-28T07:23:50Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan InProgress (60%).==== payload===" logMassage="OSSV & Code Health Scan InProgress" progress=60 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:50Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:50Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:50Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:50Z" level=info msg="====Change Status ====OSSV & Code Health Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=error msg="Failed to fetchurlhttps://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pomstatusCode429"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errorjavax.annotation:javax.annotation-api:1.3.2 was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=info msg="[PERF] Parsed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml in 60.141767ms: found 3 packages"
+time="2026-12-28T07:23:50Z" level=info msg="Detecting vulnerabilities..."
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Scanning 3 packages for vulnerabilities in /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Calling library.Detect for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml (app.Type: pom)"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-DETECT] Starting parallel vulnerability scan for 3 packages (max concurrency: 8, CPU cores: 16)"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: javax:javaee-api"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7-ejb"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: javax.annotation:javax.annotation-api"
+time="2026-12-28T07:23:50Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:50Z" level=info msg="ProcessModulesFromRootResults: Starting per-module result generation" languagesCount=3 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master" scannerType="Code Health" totalRootIssues=16542
+time="2026-12-28T07:23:50Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=0 language=jsp sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml" sampleRule=cq-jsp-0077
+time="2026-12-28T07:23:50Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=1 language=jsp sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/src/main/webapp/quoteDataPrimitive.jsp" sampleRule=cq-jsp-0031
+time="2026-12-28T07:23:50Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=2 language=jsp sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml" sampleRule=cq-jsp-0077
+time="2026-12-28T07:23:50Z" level=info msg="Single module detected, skipping per-module result files to avoid duplication" moduleCount=1 moduleName=daytrader-ee7-web
+time="2026-12-28T07:23:50Z" level=info msg="[SCANNER-EXEC] Code Health scanner completed successfully"
+time="2026-12-28T07:23:50Z" level=error msg="Failed to fetchurlhttps://repo.maven.apache.org/maven2/taglibs/standard/1.1.1/standard-1.1.1.pomstatusCode429"
+time="2026-12-28T07:23:50Z" level=error msg="Repository errortaglibs:standard:1.1.1 was not found in local/remote repositories"
+time="2026-12-28T07:23:50Z" level=info msg="[PERF] Parsed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml in 63.885204ms: found 5 packages"
+time="2026-12-28T07:23:50Z" level=info msg="Detecting vulnerabilities..."
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Scanning 5 packages for vulnerabilities in /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL] Calling library.Detect for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml (app.Type: pom)"
+time="2026-12-28T07:23:50Z" level=info msg="[PARALLEL-DETECT] Starting parallel vulnerability scan for 5 packages (max concurrency: 8, CPU cores: 16)"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7-web"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: net.wasdev.wlp.sample:daytrader-ee7-ejb"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: javax.annotation:javax.annotation-api"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: taglibs:standard"
+time="2026-12-28T07:23:50Z" level=info msg="Checking Java vulnerabilities in both maven:: and vulnerability buckets for package: javax:javaee-api"
+time="2026-12-28T07:23:56Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package javax:javaee-api: scanned 139772 vulnerabilities, found 0 matches, took 5.52336482s"
+time="2026-12-28T07:23:56Z" level=info msg="Retrieved 0 advisories for package javax:javaee-api@7.0"
+time="2026-12-28T07:23:56Z" level=info msg="Vulnerability detection summary for package javax:javaee-api@7.0: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:56Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package taglibs:standard: scanned 139772 vulnerabilities, found 0 matches, took 5.537391294s"
+time="2026-12-28T07:23:56Z" level=info msg="Retrieved 0 advisories for package taglibs:standard@1.1.1"
+time="2026-12-28T07:23:56Z" level=info msg="Vulnerability detection summary for package taglibs:standard@1.1.1: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:56Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package javax:javaee-api: scanned 139772 vulnerabilities, found 0 matches, took 5.570800491s"
+time="2026-12-28T07:23:56Z" level=info msg="Retrieved 0 advisories for package javax:javaee-api@7.0"
+time="2026-12-28T07:23:56Z" level=info msg="Vulnerability detection summary for package javax:javaee-api@7.0: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7: scanned 139772 vulnerabilities, found 0 matches, took 7.244070904s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader7: scanned 139772 vulnerabilities, found 0 matches, took 7.28510875s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader7@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader7@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL-DETECT] Completed parallel vulnerability scan: found 0 total vulnerabilities across 1 packages"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL] library.Detect completed for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml: found 0 vulnerabilities"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Completed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/pom.xml in 7.291109826s (parse: 4.515334ms, scan: 7.286427078s, vulnerabilities: 0)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7-ejb: scanned 139772 vulnerabilities, found 0 matches, took 7.299768386s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7-web: scanned 139772 vulnerabilities, found 0 matches, took 7.317931706s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7-web@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7-web@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL-DETECT] Completed parallel vulnerability scan: found 0 total vulnerabilities across 3 packages"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL] library.Detect completed for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml: found 0 vulnerabilities"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Completed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7/pom.xml in 7.323920441s (parse: 4.613557ms, scan: 7.319177912s, vulnerabilities: 0)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package javax.annotation:javax.annotation-api: scanned 139772 vulnerabilities, found 0 matches, took 7.296182002s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package javax.annotation:javax.annotation-api@1.3.2"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package javax.annotation:javax.annotation-api@1.3.2: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7-ejb: scanned 139772 vulnerabilities, found 0 matches, took 7.320307345s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package javax.annotation:javax.annotation-api: scanned 139772 vulnerabilities, found 0 matches, took 7.331199562s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package javax.annotation:javax.annotation-api@1.3.2"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package javax.annotation:javax.annotation-api@1.3.2: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7-ejb: scanned 139772 vulnerabilities, found 0 matches, took 7.335850379s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7-ejb@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL-DETECT] Completed parallel vulnerability scan: found 0 total vulnerabilities across 3 packages"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL] library.Detect completed for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml: found 0 vulnerabilities"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Completed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/pom.xml in 7.396287862s (parse: 60.141767ms, scan: 7.336094094s, vulnerabilities: 0)"
+time="2026-12-28T07:23:58Z" level=warning msg="[VULN-BUCKET] Slow vulnerability bucket scan for package net.wasdev.wlp.sample:daytrader-ee7-web: scanned 139772 vulnerabilities, found 0 matches, took 7.3358714s"
+time="2026-12-28T07:23:58Z" level=info msg="Retrieved 0 advisories for package net.wasdev.wlp.sample:daytrader-ee7-web@1.0-SNAPSHOT"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability detection summary for package net.wasdev.wlp.sample:daytrader-ee7-web@1.0-SNAPSHOT: 0 advisories processed, 0 vulnerabilities found, 0 skipped (not vulnerable), 0 skipped (duplicates)"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL-DETECT] Completed parallel vulnerability scan: found 0 total vulnerabilities across 5 packages"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL] library.Detect completed for /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml: found 0 vulnerabilities"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Completed pom.xml /modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/pom.xml in 7.400104481s (parse: 63.885204ms, scan: 7.336071414s, vulnerabilities: 0)"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] All pom.xml files completed processing in 7.400192253s"
+time="2026-12-28T07:23:58Z" level=info msg="pkg/vuln_client - vulnerability.go - FillInfo"
+time="2026-12-28T07:23:58Z" level=info msg="pkg/vuln_client - vulnerability.go - FillInfo"
+time="2026-12-28T07:23:58Z" level=info msg="pkg/vuln_client - vulnerability.go - FillInfo"
+time="2026-12-28T07:23:58Z" level=info msg="pkg/vuln_client - vulnerability.go - FillInfo"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Filled vulnerability details in 34.551µs"
+time="2026-12-28T07:23:58Z" level=info msg="[PERF] Total time: 7.403778388s (discover: 3.419832ms, process: 7.400255684s, fill: 34.551µs)"
+time="2026-12-28T07:23:58Z" level=info msg="[PARALLEL-PROCESS] Successfully processed 4 pom.xml files, combined into 4 results"
+time="2026-12-28T07:23:58Z" level=info msg="[OSSV-Combined] Successfully processed 4 pom.xml files, got 4 results"
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: OSSV & Code Health Scan Completed.==== payload===" logMassage="OSSV & Code Health Scan Completed" progress=100 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====OSSV & Code Health Scan request Completed==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:48.973641 profile_id:RP0000}" statusMassage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] OSSV scanner completed successfully" vulnerabilityCount=4
+time="2026-12-28T07:23:58Z" level=info msg="Starting vulnerability deduplication for 4 result targets"
+time="2026-12-28T07:23:58Z" level=info msg="Vulnerability deduplication: 0 original -> 0 deduplicated (removed 0 duplicates)"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/opensource-safety-vulnerability
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Opensource Safety Vulnerability Result File Genreted successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/opensource-safety-vulnerability/opensource-safety-vulnerability.json scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.290389 profile_id:RP0000}" scannerType="Opensource Safety Vulnerability"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Scan results successfully written to TNT1001_CMP874013_1798442628793_Vuln_Scan_Results.json and unmarshalled to types.Result"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Starting Containerization (CZ) scanner"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Starting Cloud Readiness (CR) scanner"
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API:  Initiating Cloud Readiness Scan.==== payload===" logMessage=" Cloud Readiness Scan Initiating on the repo" progress=11 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.294779 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="19th API Request Intiated==== true"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API:  Initiating containerization Scan.==== payload===" logMessage=" Containerization Scan Initiating on the repo" progress=11 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.294781 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="22th API Request Intiated==== true"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="19th API Request completed====  Cloud Readiness Scan Initiating on the repo"
+time="2026-12-28T07:23:58Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/java
+time="2026-12-28T07:23:58Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/java
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="22th API Request completed====  Containerization Scan Initiating on the repo"
+time="2026-12-28T07:23:58Z" level=info msg="Resolved rules path relative to working directory" rulesPath=/compass/rules/detection/java
+time="2026-12-28T07:23:58Z" level=info msg="Rules directory validated successfully" rulesPath=/compass/rules/detection/java
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness
+time="2026-12-28T07:23:58Z" level=info msg="Detecting languages in repository..."
+time="2026-12-28T07:23:58Z" level=info msg="Cloud Readiness: Set language distribution for progress tracking" fileCountPerLanguage="map[css:3 html:20 java:109 javascript:5 jsp:30 python:4]"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization
+time="2026-12-28T07:23:58Z" level=info msg="Detecting languages in repository..."
+time="2026-12-28T07:23:58Z" level=info msg="Containerization: Set language distribution for progress tracking" fileCountPerLanguage="map[css:3 html:20 java:109 javascript:5 jsp:30 python:4]"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="Using unified multi-domain scan results" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: Cloud Readiness Scan InProgress.==== payload===" logMessage=" Cloud Readiness Scan InProgress" progress=70 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.297938 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="Using unified multi-domain scan results" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: Containerization Scan InProgress.==== payload===" logMessage=" Containerization Scan InProgress" progress=80 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.298304 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====Cloud Readiness Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.297938 profile_id:RP0000}" statusMessage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====Containerization Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.298304 profile_id:RP0000}" statusMessage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: Cloud Readiness Scan InProgress.==== payload===" logMessage=" Cloud Readiness Scan InProgress" progress=80 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.299370 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:58Z" level=info msg="Restricting scanner result files to languages in both tech-stack.json and scanner detection" allowedLanguages="[python java html jsp css]" detectedLanguages="[java html jsp css python javascript]" techStackLanguages="[python java html jsp css]"
+time="2026-12-28T07:23:58Z" level=info msg="Skipping language in results - not in tech-stack.json and scanner-detected languages" language=javascript
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====Cloud Readiness Scan request InProgress==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.299370 profile_id:RP0000}" statusMessage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:58Z" level=info msg="Restricting scanner result files to languages in both tech-stack.json and scanner detection" allowedLanguages="[python java html jsp css]" detectedLanguages="[java html jsp css python javascript]" techStackLanguages="[python java html jsp css]"
+time="2026-12-28T07:23:58Z" level=info msg="Skipping language in results - not in tech-stack.json and scanner-detected languages" language=javascript
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Cloud Readiness Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/css-cloud-readiness.json language=css scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.301089 profile_id:RP0000}" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Cloud Readiness language result generation and submission" language=css outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/css-cloud-readiness.json violations=3
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Cloud Readiness Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/html-cloud-readiness.json language=html scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.302088 profile_id:RP0000}" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Containerization Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/java-containerization.json language=java scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.302227 profile_id:RP0000}" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Cloud Readiness language result generation and submission" language=html outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/html-cloud-readiness.json violations=47
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Cloud Readiness Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/jsp-cloud-readiness.json language=jsp scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.302795 profile_id:RP0000}" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Containerization language result generation and submission" language=java outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/java-containerization.json violations=1221
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Containerization Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/html-containerization.json language=html scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.303024 profile_id:RP0000}" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Cloud Readiness language result generation and submission" language=jsp outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/jsp-cloud-readiness.json violations=3
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Cloud Readiness Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/python-cloud-readiness.json language=python scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.303644 profile_id:RP0000}" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Containerization language result generation and submission" language=html outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/html-containerization.json violations=21
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Containerization Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/jsp-containerization.json language=jsp scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.303989 profile_id:RP0000}" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Cloud Readiness language result generation and submission" language=python outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/python-cloud-readiness.json violations=16
+time="2026-12-28T07:23:58Z" level=info msg="Completed Containerization language result generation and submission" language=jsp outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/jsp-containerization.json violations=7
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Containerization Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/python-containerization.json language=python scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.304919 profile_id:RP0000}" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Containerization language result generation and submission" language=python outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/python-containerization.json violations=48
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Containerization Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/css-containerization.json language=css scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.305592 profile_id:RP0000}" scannerType=Containerization
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ==== Cloud Readiness Result File Generated successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/java-cloud-readiness.json language=java scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.306158 profile_id:RP0000}" scannerType="Cloud Readiness"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Containerization language result generation and submission" language=css outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization/css-containerization.json violations=0
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: containerization Scan Completed.==== payload===" logMessage=" Containerization Scan successfully completed" progress=100 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.306213 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====containerization Scan request Completed==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.306213 profile_id:RP0000}" statusMessage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="24th API Request Intiated==== true"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="Completed Cloud Readiness language result generation and submission" language=java outputFile=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness/java-cloud-readiness.json violations=927
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: Cloud Readiness Scan Completed.==== payload===" logMessage=" Cloud Readiness Scan successfully completed" progress=100 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.306782 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ====Cloud Readiness Scan request Completed==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.306782 profile_id:RP0000}" statusMessage=Inprogress
+time="2026-12-28T07:23:58Z" level=info msg="21th API Request Intiated==== true"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="24th API Request completed====  Containerization Scan successfully completed"
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Starting per-module result generation" languagesCount=4 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master" scannerType=Containerization totalRootIssues=1297
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=0 language=html sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/src/main/webapp/index.html" sampleRule=cz-html-1013
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=1 language=html sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/src/main/webapp/index.html" sampleRule=cz-html-1013
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=2 language=html sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-web/src/main/webapp/index.html" sampleRule=cz-html-1013
+time="2026-12-28T07:23:58Z" level=info msg="Single module detected, skipping per-module result files to avoid duplication" moduleCount=1 moduleName=daytrader-ee7-web
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Containerization scanner completed successfully"
+time="2026-12-28T07:23:58Z" level=info msg="21th API Request completed====  Cloud Readiness Scan successfully completed"
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Starting per-module result generation" languagesCount=5 repoPath="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master" scannerType="Cloud Readiness" totalRootIssues=996
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=0 language=java sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/src/main/java/com/ibm/websphere/samples/daytrader/ejb3/TradeSLSBLocal.java" sampleRule=cr-java-0347
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=1 language=java sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/src/main/java/com/ibm/websphere/samples/daytrader/ejb3/TradeSLSBRemote.java" sampleRule=cr-java-0347
+time="2026-12-28T07:23:58Z" level=info msg="ProcessModulesFromRootResults: Sample issue filename from root" index=2 language=java sampleFilename="/modernize-data/TNT1001/APP702368/sourcecode/CMP874013/SC838949/TNT1001_CMP874013_1798442628793/sample.daytrader7-master 1/sample.daytrader7-master/daytrader-ee7-ejb/src/main/java/com/ibm/websphere/samples/daytrader/util/WebSocketJMSMessage.java" sampleRule=cr-java-0347
+time="2026-12-28T07:23:58Z" level=info msg="Single module detected, skipping per-module result files to avoid duplication" moduleCount=1 moduleName=daytrader-ee7-web
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Cloud Readiness scanner completed successfully"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Starting DB Dependency scanner"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Starting Version Upgrade (VU) scanner"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:58Z" level=info msg="DB dependency scan skipped — databases empty or unsupported type" databases="[]"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] DB Dependency scanner completed successfully"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-EXEC] Version Upgrade scanner completed successfully"
+time="2026-12-28T07:23:58Z" level=info msg="[SCANNER-ORCHESTRATOR] ✓ All scanners completed successfully" completedScanners=6
+time="2026-12-28T07:23:58Z" level=info msg="Running Repo Tree Structure scanner (cts)"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure
+time="2026-12-28T07:23:58Z" level=info msg="repo tree structure result Path /modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure/code-tree-structure.json"
+time="2026-12-28T07:23:58Z" level=info msg="Updated repo tree saved to: \n/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure/code-tree-structure.json"
+time="2026-12-28T07:23:58Z" level=info msg="Tree structure written to/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure/code-tree-structure.json"
+time="2026-12-28T07:23:58Z" level=info msg="====InsertResultFileToKafka ====Repo Tree Structure File Genreted successfully. ==== API Request Payload == " fileName=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure/code-tree-structure.json scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.360706 profile_id:RP0000}" scannerType="Repo Tree Structure"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertResultFileToKafka"
+time="2026-12-28T07:23:58Z" level=info msg="Single module detected, skipping per-module code-tree folder creation to avoid duplication" moduleCount=1 moduleName=daytrader-ee7-web
+time="2026-12-28T07:23:58Z" level=info msg="====SendLogMessage ====API: All Scan Completed.==== payload===" logMessage=Completed progress=100 scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.362031 profile_id:RP0000}"
+time="2026-12-28T07:23:58Z" level=info msg="====Change Status ==== All Scan request Completed==== API Request Payload == " scanRequest="{TNT1001_CMP874013_1798442628793 SCNR956644 SC838949 CMP874013 APP702368 TNT1001 string 2026-12-28T07:23:58.362031 profile_id:RP0000}" statusMessage=Completed
+time="2026-12-28T07:23:58Z" level=info msg="19th API Request Initiated==== true"
+time="2026-12-28T07:23:58Z" level=info msg="action === insertLog"
+time="2026-12-28T07:23:58Z" level=info msg="API URL === http://172.17.0.1:84/modernize-sr-producer/producer/writeMessage"
+time="2026-12-28T07:23:58Z" level=info msg="API Request Status Code === 200"
+time="2026-12-28T07:23:58Z" level=info msg="action === changeStatus"
+time="2026-12-28T07:23:58Z" level=info msg="19th API Request completed==== Completed"
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-health
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/cloud-readiness
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/containerization
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/version-upgrade
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/db-dependency
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/sql-dependency
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/opensource-safety-vulnerability
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/code-tree-structure
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/APP702368/scan_result/CMP874013/SCNR956644/tech-stack
+time="2026-12-28T07:23:58Z" level=info msg="Successfully created results directory" ScanResultPath=/modernize-data/TNT1001/scan_result/SCNR956644/db-mgr-compt-results
+time="2026-12-28T07:23:58Z" level=info msg="Collecting result folders for zip" moduleFolderCount=0 rootFolderCount=10 totalFolderCount=10

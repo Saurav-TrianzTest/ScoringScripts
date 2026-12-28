@@ -1,0 +1,45 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.304919",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "language": "css",
+  "domain": "cz",
+  "scan_results": {
+    "Results": [
+      {
+        "rulesSummary": {
+          "ruleWiseCount": [],
+          "totalViolations": 0,
+          "uniqueRulesViolated": 0
+        },
+        "fileStats": {
+          "totalFilesAnalyzed": 22,
+          "totalArtifactsChecked": 0,
+          "artifactWiseCount": [
+            {
+              "name": "class",
+              "count": 0
+            },
+            {
+              "name": "method",
+              "count": 0
+            },
+            {
+              "name": "function",
+              "count": 0
+            }
+          ]
+        },
+        "violationDetails": []
+      }
+    ]
+  }
+}

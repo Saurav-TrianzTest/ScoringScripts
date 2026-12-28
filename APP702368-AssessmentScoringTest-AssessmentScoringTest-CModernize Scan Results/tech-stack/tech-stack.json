@@ -1,0 +1,108 @@
+{
+  "scan_request": {
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_result_id": "SCNR956644",
+    "scan_id": "SC838949",
+    "component_id": "CMP874013",
+    "app_id": "APP702368",
+    "tenant_id": "TNT1001",
+    "scan_profile": "string",
+    "launched_on": "2026-12-28T07:23:49.007156",
+    "profile_id": "RP0000"
+  },
+  "scan_type": "Tech Stack",
+  "isLLMEnabled": false,
+  "isUSEnabled": true,
+  "domain": "ts",
+  "gitcommithash": "",
+  "repo-metadata": {
+    "linesofCode": 30064,
+    "numberOfFiles": 185,
+    "languages": [
+      {
+        "name": "python",
+        "version": "3.5",
+        "linesOfCode": 2163,
+        "numberOfFiles": 3,
+        "app_type": "",
+        "frameworks": null
+      },
+      {
+        "name": "java",
+        "version": "1.8",
+        "linesOfCode": 16887,
+        "numberOfFiles": 112,
+        "app_type": "",
+        "frameworks": null
+      },
+      {
+        "name": "html",
+        "version": "HTML4",
+        "linesOfCode": 2626,
+        "numberOfFiles": 19,
+        "app_type": "",
+        "frameworks": null
+      },
+      {
+        "name": "jsp",
+        "version": "1.2",
+        "linesOfCode": 6043,
+        "numberOfFiles": 24,
+        "app_type": "",
+        "frameworks": null
+      },
+      {
+        "name": "css",
+        "version": "CSS1",
+        "linesOfCode": 157,
+        "numberOfFiles": 2,
+        "app_type": "",
+        "frameworks": null
+      }
+    ],
+    "buildInfo": {
+      "buildType": "Maven",
+      "version": "1.0"
+    },
+    "modules": [
+      {
+        "name": "daytrader-ee7-web",
+        "path": "sample.daytrader7-master/daytrader-ee7-web",
+        "language": [
+          {
+            "name": "java",
+            "version": "1.8"
+          }
+        ],
+        "app_type": "",
+        "frameworks": null
+      }
+    ],
+    "OtherFilesCount": [
+      {
+        "name": ".txt",
+        "linesOfCode": 696,
+        "value": 6
+      },
+      {
+        "name": ".xml",
+        "linesOfCode": 1415,
+        "value": 13
+      },
+      {
+        "name": ".yml",
+        "linesOfCode": 4,
+        "value": 1
+      },
+      {
+        "name": ".yaml",
+        "linesOfCode": 73,
+        "value": 5
+      }
+    ],
+    "containerization": {
+      "isContainerized": true
+    },
+    "databases": []
+  }
+}

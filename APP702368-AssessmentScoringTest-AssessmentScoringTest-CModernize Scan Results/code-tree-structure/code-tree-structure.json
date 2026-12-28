@@ -1,0 +1,1288 @@
+{
+  "scan_request": {
+    "app_id": "APP702368",
+    "component_id": "CMP874013",
+    "launched_on": "2026-12-28T07:23:58.314373",
+    "profile_id": "RP0000",
+    "run_id": "TNT1001_CMP874013_1798442628793",
+    "scan_id": "SC838949",
+    "scan_profile": "string",
+    "scan_result_id": "SCNR956644",
+    "tenant_id": "TNT1001"
+  },
+  "scan_type": "Repo Tree Structure",
+  "tech_stack": "java",
+  "domain": "cts",
+  "Result": {
+    "name": "sample.daytrader7-master",
+    "type": "folder",
+    "children": [
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": ".travis.yml",
+        "type": "file"
+      },
+      {
+        "name": "Containerfile_db2",
+        "type": "file"
+      },
+      {
+        "name": "Dockerfile",
+        "type": "file"
+      },
+      {
+        "name": "LICENSE",
+        "type": "file"
+      },
+      {
+        "name": "README.md",
+        "type": "file"
+      },
+      {
+        "name": "README_LOAD_TEST.md",
+        "type": "file"
+      },
+      {
+        "name": "daytrader-ee7",
+        "type": "folder",
+        "children": [
+          {
+            "name": ".gitignore",
+            "type": "file"
+          },
+          {
+            "name": "pom.xml",
+            "type": "file"
+          },
+          {
+            "name": "resources",
+            "type": "folder",
+            "children": [
+              {
+                "name": "data",
+                "type": "folder",
+                "children": [
+                  {
+                    "name": "tradedb",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "README_DO_NOT_TOUCH_FILES.txt",
+                        "type": "file"
+                      },
+                      {
+                        "name": "log",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "README_DO_NOT_TOUCH_FILES.txt",
+                            "type": "file"
+                          },
+                          {
+                            "name": "log.ctrl",
+                            "type": "file"
+                          },
+                          {
+                            "name": "log286.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "logmirror.ctrl",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "seg0",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "README_DO_NOT_TOUCH_FILES.txt",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c10.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c101.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c111.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c121.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c130.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c141.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c150.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c161.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c171.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c180.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c191.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1a1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1b1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1c0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1d1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1e0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c1f1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c20.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c200.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c211.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c221.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c230.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c241.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c251.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c260.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c271.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c281.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c290.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2a1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2b1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2c1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2d0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2e1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c2f0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c300.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c31.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c311.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c321.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c331.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c340.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c351.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c361.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c371.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c380.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c391.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3a1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3b1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3c0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3d1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3e1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c3f1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c400.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c41.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c411.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c421.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c430.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c441.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c451.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c461.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c470.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c481.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c490.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4a1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4b0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4c1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4d0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4e1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c4f1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c51.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c60.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c71.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c720.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c731.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c740.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c751.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c760.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c771.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c780.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c791.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7a0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7b1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7c0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7d1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7e1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c7f1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c801.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c81.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c811.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c821.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "c90.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ca1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "cb1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "cc0.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "cd1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ce1.dat",
+                            "type": "file"
+                          },
+                          {
+                            "name": "cf0.dat",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "service.properties",
+                        "type": "file"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "src",
+            "type": "folder",
+            "children": [
+              {
+                "name": "main",
+                "type": "folder",
+                "children": [
+                  {
+                    "name": "application",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "META-INF",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "DEPENDENCIES",
+                            "type": "file"
+                          },
+                          {
+                            "name": "LICENSE.txt",
+                            "type": "file"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "liberty",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "config",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "server.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "server_db2.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "server_db2_container.xml",
+                            "type": "file"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "daytrader-ee7-ejb",
+        "type": "folder",
+        "children": [
+          {
+            "name": ".gitignore",
+            "type": "file"
+          },
+          {
+            "name": "pom.xml",
+            "type": "file"
+          },
+          {
+            "name": "src",
+            "type": "folder",
+            "children": [
+              {
+                "name": "main",
+                "type": "folder",
+                "children": [
+                  {
+                    "name": "java",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "com",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "ibm",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "websphere",
+                                "type": "folder"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "resources",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "META-INF",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "DEPENDENCIES",
+                            "type": "file"
+                          },
+                          {
+                            "name": "LICENSE.txt",
+                            "type": "file"
+                          },
+                          {
+                            "name": "MANIFEST.MF",
+                            "type": "file"
+                          },
+                          {
+                            "name": "daytrader.sql",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ejb-jar.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ibm-ejb-jar-bnd.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "persistence.xml",
+                            "type": "file"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "daytrader-ee7-web",
+        "type": "folder",
+        "children": [
+          {
+            "name": ".gitignore",
+            "type": "file"
+          },
+          {
+            "name": "pom.xml",
+            "type": "file"
+          },
+          {
+            "name": "src",
+            "type": "folder",
+            "children": [
+              {
+                "name": "main",
+                "type": "folder",
+                "children": [
+                  {
+                    "name": "java",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "META-INF",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "DEPENDENCIES",
+                            "type": "file"
+                          },
+                          {
+                            "name": "LICENSE",
+                            "type": "file"
+                          },
+                          {
+                            "name": "persistence.xml",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "build.properties",
+                        "type": "file"
+                      },
+                      {
+                        "name": "com",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "ibm",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "websphere",
+                                "type": "folder"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "webapp",
+                    "type": "folder",
+                    "children": [
+                      {
+                        "name": "META-INF",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "LICENSE",
+                            "type": "file"
+                          },
+                          {
+                            "name": "MANIFEST.MF",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "PingCDIJSF.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingHtml.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingJsf.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingJsp.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingJspEL.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingServlet2Jsp.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingWebSocketBinary.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingWebSocketJson.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingWebSocketTextAsync.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "PingWebSocketTextSync.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "WAS_V7_64-bit_performance.pdf",
+                        "type": "file"
+                      },
+                      {
+                        "name": "WEB-INF",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "beans.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "classes",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "META-INF",
+                                "type": "folder",
+                                "children": [
+                                  {
+                                    "name": "DEPENDENCIES",
+                                    "type": "file"
+                                  },
+                                  {
+                                    "name": "LICENSE",
+                                    "type": "file"
+                                  },
+                                  {
+                                    "name": "NOTICE",
+                                    "type": "file"
+                                  },
+                                  {
+                                    "name": "persistence.xml",
+                                    "type": "file"
+                                  }
+                                ]
+                              },
+                              {
+                                "name": "build.properties",
+                                "type": "file"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "faces-config.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ibm-web-bnd.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ibm-web-ext.xml",
+                            "type": "file"
+                          },
+                          {
+                            "name": "web.xml",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "account.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "account.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "accountImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "config.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "config.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "configure.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "configure.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "contentHome.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "dbscripts",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "db2",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "Table.ddl",
+                                "type": "file"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "db2i",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "Table.ddl",
+                                "type": "file"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "derby",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "Table.ddl",
+                                "type": "file"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "oracle",
+                            "type": "folder",
+                            "children": [
+                              {
+                                "name": "Table.ddl",
+                                "type": "file"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "displayQuote.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "error.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "favicon.ico",
+                        "type": "file"
+                      },
+                      {
+                        "name": "footer.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "header.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "images",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "DayTraderHead_blue.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "DayTraderHead_red.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "about.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "account.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "arrowdown.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "arrowup.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "bottomRedBar.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "configuration.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "dayTraderLogo.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "daytrader_simple_arch.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "faq.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "graph.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "home.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "homeBanner.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "line.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "logout.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "lower_banner.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "menuHome.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "nav_bg.png",
+                            "type": "file"
+                          },
+                          {
+                            "name": "portfolio.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "primitives.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "quotes.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "reports.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "spacer.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "ticker-anim.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "topRedBar.gif",
+                            "type": "file"
+                          },
+                          {
+                            "name": "topline.jpg",
+                            "type": "file"
+                          },
+                          {
+                            "name": "tradeOverview.png",
+                            "type": "file"
+                          },
+                          {
+                            "name": "tradingAndPortfolios.gif",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "index.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "index.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "leftMenu.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "marketSummary.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "marketSummary.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "marketSummary.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "order.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "order.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "orderImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "portfolio.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "portfolio.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "portfolioImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "properties",
+                        "type": "folder",
+                        "children": [
+                          {
+                            "name": "daytrader.properties",
+                            "type": "file"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "quote.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "quote.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "quoteDataPrimitive.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "quoteImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "register.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "register.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "registerImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "runStats.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "sample.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "style-jsf.css",
+                        "type": "file"
+                      },
+                      {
+                        "name": "style.css",
+                        "type": "file"
+                      },
+                      {
+                        "name": "tradehome.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "tradehome.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "tradehomeImg.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "web_prmtv.html",
+                        "type": "file"
+                      },
+                      {
+                        "name": "web_prmtv.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "welcome.jsp",
+                        "type": "file"
+                      },
+                      {
+                        "name": "welcome.xhtml",
+                        "type": "file"
+                      },
+                      {
+                        "name": "welcomeImg.jsp",
+                        "type": "file"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "db2jars",
+        "type": "folder"
+      },
+      {
+        "name": "deploy",
+        "type": "folder",
+        "children": [
+          {
+            "name": "daytrader7-deploy.yaml",
+            "type": "file"
+          },
+          {
+            "name": "db2-role-n-sa.yaml",
+            "type": "file"
+          },
+          {
+            "name": "db2-secret.yaml",
+            "type": "file"
+          },
+          {
+            "name": "tradedb-service.yaml",
+            "type": "file"
+          },
+          {
+            "name": "tradedb.yaml",
+            "type": "file"
+          }
+        ]
+      },
+      {
+        "name": "jmeter_files",
+        "type": "folder",
+        "children": [
+          {
+            "name": "README.txt",
+            "type": "file"
+          },
+          {
+            "name": "daytrader7.jmx",
+            "type": "file"
+          },
+          {
+            "name": "daytrader7_mojarra.jmx",
+            "type": "file"
+          }
+        ]
+      },
+      {
+        "name": "jvm.container.options",
+        "type": "file"
+      },
+      {
+        "name": "pom.xml",
+        "type": "file"
+      },
+      {
+        "name": "scripts",
+        "type": "folder",
+        "children": [
+          {
+            "name": "daytrader_SILENT_singleServer.py",
+            "type": "file"
+          },
+          {
+            "name": "resource_scripts.py",
+            "type": "file"
+          },
+          {
+            "name": "tuneDayTrader.py",
+            "type": "file"
+          }
+        ]
+      },
+      {
+        "name": "zos_db2_files",
+        "type": "folder",
+        "children": [
+          {
+            "name": "RUNSTAT.JCL",
+            "type": "file"
+          },
+          {
+            "name": "dbbind.jcl",
+            "type": "file"
+          },
+          {
+            "name": "dbtable.jcl",
+            "type": "file"
+          }
+        ]
+      }
+    ]
+  }
+}
