@@ -1,0 +1,27 @@
+{
+  "command": {},
+  "plugin": [],
+  "share": "disabled",
+  "username": "saurav.sharma",
+  "mode": {},
+  "agent": {},
+  "provider": {
+    "corchestra": {
+      "name": "C/Orchestra",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://corchestra.trianz.com/v1",
+        "instanceURL": "https://corchestra.trianz.com"
+      },
+      "models": {
+        "Bach": {
+          "name": "Bach",
+          "reasoning": false,
+          "temperature": true,
+          "tool_call": true
+        }
+      }
+    }
+  },
+  "model": "corchestra/Bach"
+}
